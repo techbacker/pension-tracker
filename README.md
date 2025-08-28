@@ -3,6 +3,8 @@
 A React based retirement planning tool that helps users visualize their
 pension savings and retirement income projections.
 
+<img src="public/Retirement-Planner-desktop.png">
+
 ## Features
 
 - **Pension Input Form**: Enter income goals, contributions, and retirement
