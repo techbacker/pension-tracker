@@ -1,0 +1,20 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 32px;
+  text-align: center;
+}
+
+/* Tablet view */
+@media (max-width: 768px) {
+  #root {
+    padding: 0 16px;
+  }
+}
+
+/* Mobile view */
+@media (max-width: 480px) {
+  #root {
+    padding: 0 8px;
+  }
+}
